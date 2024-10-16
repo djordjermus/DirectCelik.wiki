@@ -1,0 +1,9 @@
+Paket je objavljen o nuget.org, tako da ga lako možete instalirati preko vašeg omiljenog package menadžera. U Visual Studio ga možete instalirati na projekat tako što ćete kliknuti desnim klikom na projekat u koji ga želite instalirati, pa ćete izabrati opciju `Manage Nuget Packages`. Kada Vam otvori prozor sa listom NuGet paketa, potrebno je da kliknete na Tab browse, i da pretražite `DirectCelik`. Kada nađete paket u listi potrebno je instalirati najnoviju verziju paketa.
+
+Ako ne možete naći paket u `Browse` tabu, proverite da imate `nuget.org` u izvorima paketa. To možete proveriti u drop down meniju, na desnoj strani `Browse` taba, sa labelom `Package sources`. Ako nemate možete ga dodati, tako što ćete otići u meni `Tools/Options/Nuget Package Manager/Package Sources`, i nakon što ga dodate, prođite korake za instalaciju ispočetka.
+
+Nakon što je sam paket instaliran, morate dodati i [`celikapi.dll`](http://ca.mup.gov.rs/ca/ca_lat/start/kes/) fajlove sa MUPovog sajta. Arhive sa 32bitnom i 64bitnom verzijom dll-a možete naći pri dnu taba `INSTALACIJA SOFTVERA ZA LIČNE KARTE`. Skinite obe verzije, i iz njih izvadite celikapi.dll fajlove, uz to da preimenujete 32bitnu verziju u `CelikApiX32.dll` i 64bitnu verziju u `CelikApiX64.dll`. Date fajlove ubacite u svoj projekat i podesite da se pri izgradnji vašeg projekta oni kopiraju u koreni direktorijum izlaza. Najlakše je to učiniti tako što ćete dva DLL fajla ubaciti u koren vašeg proketa, i tako što ćete im podesiti `Copy To Output Directory` na `Always` ili `Copy if newer`.
+
+Potvrdite da je NuGet paket instaliran, kao i da su nako izgradnje dva DLL fajla kopirana u koren izlaza projekta.
+
+Sa time ste završili instalaciju `DirectCelik`.
